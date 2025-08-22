@@ -28,7 +28,7 @@ export default function App() {
     Keyboard.dismiss();  
   }                    
 
-  const KEY_GPT = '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';
+  const KEY_GPT = '';
 
   const prompt = `Sugira uma receita detalhada para o ${ocasiao} usando os ingredientes: ${ingr1}, ${ingr2}, ${ingr3} e ${ingr4} e pesquise a receita no YouTube. Caso encontre, informe o link.`;
 
