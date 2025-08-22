@@ -3,7 +3,6 @@ import { MaterialIcons } from '@expo/vector-icons';
 import { useState } from 'react'
 
 
-
 const alturaStatusBar = StatusBar.currentHeight
 
 
