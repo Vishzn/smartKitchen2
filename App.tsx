@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 
 const alturaStatusBar = StatusBar.currentHeight;
-const KEY_GEMINI = 'AIzaSyAN-Iz7egy8hCJ9ov3JqsGuW_7guEf4Rk8'; // Substitua pela sua chave de API
+const KEY_GEMINI = ''; // Substitua pela sua chave de API
 
 const genAI = new GoogleGenerativeAI(KEY_GEMINI);
 
